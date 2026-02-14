@@ -1,25 +1,23 @@
 ---
-pagetitle: "Hessam Mehr — CV"
+pagetitle: "Kinda Al-Hourani — CV"
 css: CV.css
 ---
 
-# Hessam Mehr <span class="credentials">PhD MRSC</span>
+# Kinda Al-Hourani <span class="credentials">BA BM BCh DPhil MRCP</span>
 
 <div class="contact-grid">
 <div class="contact-left">
 
-Lecturer in Chemistry and AI for Science  
-Department of Chemistry, King's College London  
-Strand, London WC2R 2LS  
-[Hessam.Mehr@kcl.ac.uk][email]
+ST5 Haematology Registrar (GMC 7600959)  
+Scotland Deanery-West  
+NHS Greater Glasgow and Clyde  
 
 </div>
 <div class="contact-right">
 
-[mehr-research.science] / [hessammehr.github.io]  
-[orcid.org/0000-0001-7710-3102][ORCiD]  
-[Google Scholar] / [LinkedIn]  
-GitHub: [hessammehr][github] / [MehrResearch][group-github]
+[Kinda.Al-Hourani@nhs.scot][email]  
+[orcid.org/0000-0002-7730-9001][ORCiD]  
+[Google Scholar]  
 
 </div>
 </div>
@@ -28,24 +26,32 @@ GitHub: [hessammehr][github] / [MehrResearch][group-github]
 
 ## Employment
 
-### Lecturer in Chemistry and AI for Science <span> King's College London, UK | Incoming (2026–) </span>
+### Specialty Trainee in Haematology <span> Scotland Deanery-West, UK | (2023–2028 expected) </span>
+Five-year post-graduate training programme encompassing haemato-oncology, laboratory haematology, haemostasis/thrombosis, transfusion and general haematology. Highest-ranked applicant in national recruitment exercise.
 
-### Leverhulme Early Career Fellow <span> University of Glasgow, UK | 2022–2025 </span>
-My fellowship leveraged automation and computational modelling to radically expand the gamut of interpretable experimental regimes in chemistry, with chemistry in aerosols as a first paradigm. I created a modular, digitally controlled aerosol reactor — the first of its kind — and championed its adoption as a medium for chemical synthesis and discovery. Applications ranging from materials chemistry to antimicrobial discovery are being pursued within my group and via collaborations.
+### Honorary Clinical Lecturer <span> School of Medicine, University of Glasgow, UK | 2021–2026 </span>
 
-### Post-doctoral Researcher <span> Cronin Group, University of Glasgow, UK | 2018–2022 </span>
-Focus areas include (i) the digitisation of synthetic chemistry, leading to [two](#chempu) [Science papers](#xdl) and commercialisation via a [patent](#patent-chemputer) that now underpins a £40M spin-out company; and (ii) algorithmic discovery of new reactivity via automated platforms integrating online analytical instruments.
+### Honorary Clinical Research Fellow <span> Opperman Group, University of Oxford | 2022–20</span>
+Single-cell proteomic analysis in the context of relapsed/refractory multiple myeloma.
 
-### NMR Specialist <span> Health Canada, Canada | 2017–2018</span>
-I devised a system combining signal processing algorithms with probability theory to automate the quantitative analysis of complex forensic drug samples. Alongside continued development at Health Canada and nationwide deployment, the underlying technical innovations were [published](#nmr) in a special issue of *Mag. Reson. Chem.*
+### Internal Medicine Training <span> NHS Greater Glasgow and Clyde | 2021–23</span>
+Undertaken within Glasgow Academic Training Environment. Encompassing rheumatology, endocrinology, geriatrics, nephrology, cardiology and critical care.
+
+### Clinical Fellow in Haematology <span> NHS Greater Glasgow and Clyde | 2020–21</span>
+
+### Academic Foundation Programme <span> NHS Greater Glasgow and Clyde | 2018–20</span>
+Clinical training in general medicine, geriatrics and general surgery. Honorary Clinical Lecturer status at the University of Glasgow, with research experience characterizing early mutation dynamics in acute HCV infection using Bayesian approaches.
+
 
 ## Education
+### BMBCh – Primary Medical Qualification <span> University of Oxford, UK | 2014–2018 </span>
+Awarded Sidney Truelove Prize for gastroenterology, James Tudor Prize from the Anglo–French Medical Society, and the Elizabeth Anderson Prize from the UK Medical Women's Fellowship. Research project: "Analysis of context-dependent eQTL in peripheral immune cells" at the Wellcome Trust Centre for Human Genetics, University of Oxford.
 
-### PhD – Chemistry <span> University of British Columbia, Canada | 2012–2017 </span>
-From doped silicon to superconductors, the ability to fine-tune materials' electronic structure has transformed the landscape of possible material properties. Translating this idea to the field of organic chemistry, I demonstrated how the interplay of molecular shape and electron delocalisation can modulate and even defy properties like aromaticity.
+### DPhil – Medical Sciences <span> MRC Weatherall Institute of Molecular Medicine, University of Oxford, UK | 2011–2015 </span>
+Funded by Nuffield Department of Medicine doctoral prize studentship. Thesis title: "Antiviral effects of bone morphogenetic proteins and the activins", supervised by Prof A. Hal Drakesmith.
 
-### BSc – Electrical Engineering <span> Sharif University of Technology, Iran | 2005–2009 </span>
-Focus areas: Digital signal processing, photonic crystals.
+### BA – Medical Sciences <span> University of Oxford, UK | 2008–2011 </span>
+First part of medical degree alongside intercalated bachelor's degree. Final honours project: role of E-cadherin switch in a murine model of intenstinal adenocarcinoma. Awarded Gibbs Prize in physiological sciences, Wilder Penfield Memorial Prize in medicinal biology, and senior undergraduate scholarship.
 
 ## Research highlights
 
@@ -62,99 +68,14 @@ Wosik, J.; Zhu, C.; Li, Z.; [Mehr, S. H. M.]{.underline}, *Digital Discovery*, *
 
 > **Enriching rather than trivialising chemistry via digitisation:** Growing interest in machine learning and automation in chemistry raises the question of whether future chemistry will be "lab-free" or reduced to massive robotic chemistry farms to harvest information and AI models to ingest it. I explore possibilities beyond these extremes, where enabling exploration of richer experimental spaces unlocks a third, more exciting, direction for  digitisation.
 
-<!-- ### ▶ Operational considerations for approximating Molecular Assembly by Fourier transform mass spectrometry
-Weiss, G. M.; Asche, S.; Mclain, H.; Chung, A. H.; [Mehr, S. H. M.]{.underline}; Cronin, L.; Graham, H.
-*Frontiers in Astronomy and Earth Sciences*, **2024** ([10.3389/fspas.2024.1485483](https://doi.org/10.3389/fspas.2024.1485483))
 
-> This NASA collaboration deploys my [RecursiveMA algorithm](#recursiveMA) in the context of finding evidence of extra-terrestrial life in tandem mass spectrometry data. -->
+## Conference abstracts
 
-### ▶ In situ synthesis within micron-sized hydrogel reactors created via programmable aerosol chemistry
-Zhang, L.; [Mehr, S. H. M.]{.underline}
-*Digital Discovery*, **2024** ([10.1039/D4DD00139G](https://doi.org/10.1039/D4DD00139G))
 
-> **Aerosol-generated hydrogel microdroplets as miniature self-assembled reactors:** Hydrogel matrices hold promise as a locus for inhomogeneous chemistry, especially in the micron range, where reactants and products can be transported via diffusion. In this work, we generated reactive microdroplets of sodium alginate which, upon contact with and cross-linking with a reagent-loaded solution of calcium ions, acted as hydrogel containers for subsequent *in situ* reactivity within them. *Featured on the front cover of December 2024 issue.*
-
-<!-- ### ▶ Programmable real-time execution of scientific experiments using a domain specific language for the Raspberry Pi Pico
-[Mehr, S. H. M.]{.underline}
-*Under review*, ([preprint](https://doi.org/10.36227/techrxiv.173896967.76043093/v1)) -->
-
-<!-- ### ▶ Constructing the Molecular Tree of Life using Assembly Theory and Mass Spectrometry
-Kahana, A.; MacLeod, A.; [Mehr, S. H. M.]{.underline}, Sharma, A. et al.
-*Under review* ([preprint](https://doi.org/10.48550/arXiv.2408.09305)) -->
-
-### ▶ Reaction blueprints and logical control flow for parallelized chiral synthesis in the Chemputer
-Šiaučiulis, M.; Knittl-Frank, C.; [Mehr, S. H. M]{.underline}; Clarke, E.; Cronin, L.
-*Nat. Commun.*, **2024** ([10.1038/s41467-024-54238-6](https://doi.org/10.1038/s41467-024-54238-6))
-
-> Early means of programming robotic modules for chemical synthesis show immense promise for deployment in research and industrial labs, but lack the fundamental constructs — re-usable reactions, parallel synthesis, and a higher-level representation of reagents and hardware — needed to tackle more ambitious synthetic challenges. I designed a first-class implementation of these constructs in the χDL 2.0 language whilst maintaining compatibility with the existing repertoire of procedures digitised via χDL 1.0.
-
-### ▶ Investigating and Quantifying Molecular Complexity Using Assembly Theory and Spectroscopy{#recursiveMA}
-Jirasek, M.; Sharma, A.; Bame, J.; [Mehr, S. H. M.]{.underline}, et al.
-*ACS Cent. Sci.*, **2024** ([10.1021/acscentsci.4c00120](https://doi.org/10.1021/acscentsci.4c00120))
-
-> Tandem mass spectrometry is a formidable tool for analysing complex mixtures of unknown compounds, e.g. exoplanet samples, but pinpointing compounds of interest without extrapolating from currently known species remains a challenge. In this collaboration with the Cronin Group, I devised a recursive algorithm ([RecursiveMA](https://github.com/hessammehr/recursiveMA)) that searches tandem MS dataset for evidence of shared molecular building blocks, quantitatively differentiating complex molecules from those that are simply large.
-
-### ▶ Digitizing chemical discovery with a Bayesian explorer for interpreting reactivity data
-[Mehr, S. H. M.]{.underline}; Caramelli, D.; Cronin, L.
-*PNAS*, **2023** ([10.1073/pnas.2220045120](https://doi.org/10.1073/pnas.2220045120))
-
-> **A fresh take on AI in chemistry:** The applications of AI in chemistry are proliferating, yet instead of empowering expert chemists to undertake larger-scale experiments, most efforts supplant the chemist with data-hungry and opaque models. Bridging Bayesian probability and chemistry, we built a system that encodes and formalises chemists' intuition into a probabilistic model working in tandem with a robotic chemistry platform to explore large experimental spaces and plan next investigations.
-
-### ▶ Automated Qualitative and Quantitative Analysis of Complex Forensic Drug Samples using ¹H NMR
-[Mehr, S. H. M.]{.underline}; Tang, A. W.; Laing, R. R.
-*Magn. Reson. Chem.*, **2023** ([10.1002/mrc.5265](https://doi.org/10.1002/mrc.5265))
-
-> **Digital signal processing and statistics to counter drug epidemics:** Developing bespoke analytical protocols for drug detection is resource intensive and time consuming, incompatible with tackling rapidly emerging crises, such as the fentanyl epidemic. At Health Canada, we demonstrated an automated <sup>1</sup>H NMR-based pipeline, based on advanced signal processing techniques and statistical inference, that can be applied to new analytes and sample types with little adaptation or method development.
-
-### ▶ Digitization and validation of a chemical synthesis literature database in the ChemPU{#chempu}
-Rohrbach, S.; Šiaučiulis, M.; Chisholm, G.; Pirvan, P.-A.; Saleeb, M.; [Mehr, S. H. M.]{.underline}; et al.
-*Science*, **2022** ([10.1126/science.abo0058](https://doi.org/10.1126/science.abo0058))
-
-<!-- > **On-demand digital synthesis:** Just as the digitisation of music led to on-demand streaming services, we demonstrate how digitization of the chemical literature enables an automated synthesis platform to directly execute published procedures without human intervention. The work highlights the power of abstract chemical description languages in separating procedure specification from hardware-specific implementation details. -->
-
-### ▶ A universal system for digitization and automatic execution of the chemical synthesis literature{#xdl}
-[Mehr, S. H. M.]{.underline}; Craven, M.; Leonov, A. I.; Keenan, G.; Cronin, L.
-*Science*, **2020** ([10.1126/science.abc2986](https://doi.org/10.1126/science.abc2986))
-
-> **Hardware-independent synthesis automation:** Digitising synthesis requires in-depth knowledge of vendor specific programming interfaces and lengthy development to adapt literature protocols to robotic execution. Our high-level hardware-independent chemical programming language XDL formalises the chemical literature's universal method for describing synthesis procedures in prose and translates these descriptions to robot-ready instructions.
-
-### ▶ Stabilization of a Strained Heteroradialene by Peripheral Electron Delocalization
-[Mehr, S. H. M.]{.underline}; Patrick, B. O.; MacLachlan, M. J.
-*Org. Lett.*, **2016** ([10.1021/acs.orglett.6b00577](https://doi.org/10.1021/acs.orglett.6b00577))
-
-> **Aromaticity challenged:** We designed & synthesised a molecule shaped by three conflicting forces — aromaticity, strong peripheral electron delocalisation and steric interactions at odds with both of these. The resulting structure demonstrates the power of molecular design to elicit exceptional properties from ordinary functional groups, and a new strategy for molecular activation.
-> 
-> ![Heteroradialene](images/Heteroradialene%20combined.svg)\
-
-## Books
-### Building a digital chemistry lab <span>Royal Society of Chemistry Books </span>
-[Mehr, S. H. M.]{.underline} RSC Foundations Series, publication expected in 2026.
-
-## Selected talks and seminars
-### Invited speaker
-[Interdisciplinary Micro Nano and Molecular Systems Symposium](https://pfringberg.wordpress.com/), Schloss Ringberg, 2025
-
-### Invited seminar
-Department of Chemistry, King's College London, 2025
-
-### Invited seminar
-Institute of Chemical Sciences, Heriot–Watt University, 2025
-
-### Time-Resolved Chemical Discovery in a Mass Spectrometer-Coupled Programmable Aerosol Reactor 
-Annual Aerosol Science Conference, York, 2024
-
-### Bringing back the human touch: Expert-in-the-loop AI in chemistry using probabilistic models
-7th RSC AI in Chemistry Symposium, Cambridge, 2024
-
-### Aerosols as a new reaction medium for massively parallel chemical discovery
-Annual Aerosol Science Conference, Teddington, 2023
-
-### Probablistic reasoning: From interpreting known chemistry to discovering the unknown
-Invited talk, ScotCHEM Computational Chemistry Symposium, Edinburgh, 2022
-
-## Patents
-### Automated chemical synthesis platform <span>GB, [WO2021219999 (A1)][GB-patent], **2021**; US [17/922,240][US-patent], **2023**</span>{#patent-chemputer}
-Cronin, L.; <span class="author-self">Mehr, H.</span>; Craven, M.; Leonov, A. I.
+## Book chapters
+### Investigation and Management of Endocrinopathies in Thalassaemia Major
+ <span>In _Human Blood Group Systems and Haemoglobinopathies_</span>
+IntechOpen ([10.5772/intechopen.82992](https://doi.org/10.5772/intechopen.82992))
 
 ## Grants and awards
 
@@ -362,20 +283,6 @@ Frischmann, P.D.; [Mehr, S.H.M.]{.underline}; Patrick, B.O.; Lelj, F.; MacLachla
 [Mehr, S.H.M.]{.underline}; Khorasani, S.  
 *Photonic and Phononic Crystal Materials and Devices X* 7609, 238-248, **2010**</details>
 
-[Google Scholar]: https://scholar.google.com/citations?user=HeyhCHEAAAAJ
-[ORCiD]: https://orcid.org/0000-0001-7710-3102
-[LinkedIn]: https://linkedin.com/in/hessammehr
-[email]: mailto:Hessam.Mehr@kcl.ac.uk
-[mehr-research.science]: https://mehr-research.science/
-[hessammehr.github.io]: https://hessammehr.github.io/
-[micro:bit talk]: https://www.youtube.com/watch?v=LdGD7-9-e5A
-[Digital chemistry for digital natives]: https://0101chem.science/
-[Sound Chemistry]: https://sound-chemistry.science/
-[Hack the ARC]: https://www.gla.ac.uk/research/arc/researchersandstaff/hackthearc/thehackersarc/
-[ARC MakerSpace]: https://www.gla.ac.uk/research/arc/researchersandstaff/arcmakerspace/
-[Nuffield Research Placements]: https://www.nuffieldresearchplacements.org/
-[Shadow Board]: https://www.gla.ac.uk/myglasgow/staff/shadowboard/
-[GB-patent]: https://worldwide.espacenet.com/publicationDetails/biblio?FT=D&date=20211104&DB=EPODOC&locale=en_EP&CC=WO&NR=2021219999A1&KC=A1&ND=5
-[US-patent]: https://patents.google.com/patent/US20230173450A1/en
-[github]: https://github.com/hessammehr
-[group-github]: https://github.com/MehrResearch
+[Google Scholar]: https://scholar.google.com/citations?user=p84YxlEAAAAJ
+[ORCiD]: https://orcid.org/0000-0002-7730-9001
+[email]: mailto:Kinda.Al-Hourani@nhs.scot
